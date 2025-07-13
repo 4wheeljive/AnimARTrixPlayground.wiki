@@ -1,6 +1,6 @@
 Welcome to the AnimARTrixPlayground wiki!
-<img width="2493" height="1637" alt="Screenshot 2025-07-13 032344" src="https://github.com/user-attachments/assets/f9d495c7-3211-429f-a589-f9de9abe837f" />
-<img width="2576" height="1661" alt="Screenshot 2025-07-13 025204" src="https://github.com/user-attachments/assets/ad296099-5853-4db4-815f-ffa8dc97757d" />
+<img src="https://github.com/user-attachments/assets/f9d495c7-3211-429f-a589-f9de9abe837f" />
+<img src="https://github.com/user-attachments/assets/ad296099-5853-4db4-815f-ffa8dc97757d" />
 <img width="2480" height="1584" alt="Screenshot 2025-07-13 025001" src="https://github.com/user-attachments/assets/e905f3d6-adc9-4b1b-846e-5023cb2ba87a" />
 <img width="2539" height="1547" alt="Screenshot 2025-07-12 234526" src="https://github.com/user-attachments/assets/91ec7212-d553-4889-899c-f558f44ded27" />
 <img width="2551" height="1630" alt="Screenshot 2025-07-12 233713" src="https://github.com/user-attachments/assets/06184bba-4a12-48d3-8479-960d15d33d26" />
