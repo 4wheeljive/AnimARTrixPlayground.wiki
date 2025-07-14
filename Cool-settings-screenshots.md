@@ -1,5 +1,7 @@
-Welcome to the AnimARTrixPlayground wiki!
+Spiralicious! This is one of the coolest animations I've created so far:
 <img src="https://github.com/user-attachments/assets/f9d495c7-3211-429f-a589-f9de9abe837f" />
+
+Others:
 <img src="https://github.com/user-attachments/assets/ad296099-5853-4db4-815f-ffa8dc97757d" />
 <img src="https://github.com/user-attachments/assets/e905f3d6-adc9-4b1b-846e-5023cb2ba87a" />
 <img src="https://github.com/user-attachments/assets/91ec7212-d553-4889-899c-f558f44ded27" />
