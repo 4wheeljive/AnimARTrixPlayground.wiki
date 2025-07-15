@@ -1,5 +1,6 @@
 SPiralicious! (sic: SP=>https://github.com/StefanPetrick)
 (Speaking of whom, I realized I misspelled his name in the credits that appear at the top of the screenshots below. That's since been fixed!)
+(Also a bit of a shoutout to https://github.com/marmilicious, who has really helped my entry into the FastLED world.)
 
 This is one of the coolest animations I've dialed in so far:
 <img src="https://github.com/user-attachments/assets/f9d495c7-3211-429f-a589-f9de9abe837f" />
