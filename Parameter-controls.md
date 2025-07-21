@@ -1,3 +1,5 @@
+NOTE (250721): THE INFO BELOW IS OUT OF DATE. I'LL GET THIS UPDATED SOON
+
 The sliders are a handful of parameter variables that are included in various combinations and configurations in each of the Animation functions in myAnimartrix_detail.hpp.
 
 Each slider has its own min/max/step values mapped to be reasonably useful across various animations.
