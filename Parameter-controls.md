@@ -4,7 +4,7 @@ The sliders are a handful of parameter variables that are included in various co
 
 Each slider has its own min/max/step values mapped to be reasonably useful across various animations.
 
-With three exceptions, the Pattern Control parameters are multiplication factors that range from 0.1 to an integer between 2 and 10.
+With several exceptions, the Pattern Control parameters are multiplication factors that range from 0.1 to an integer between 2 and 10.
 
 RadiusA and RadiusB values range from -10 to +30 and are added to a radius function in several animations.
 
